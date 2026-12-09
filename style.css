@@ -221,9 +221,9 @@ nav ul a.active {
       transparent 56px
     ),
     repeating-linear-gradient(
-      var(--paper) 0 39px,
-      var(--line) 39px 40px
-    );
+  var(--paper) 0 30px,
+  var(--line) 30px 31px
+);
 }
 
 .page::before {
