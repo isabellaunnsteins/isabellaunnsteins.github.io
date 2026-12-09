@@ -1,16 +1,30 @@
 
+/* ==========================================
+   PINK & MAROON THEME
+   ========================================== */
+
 :root {
-  --maroon: #641b35;
-  --wine: #87334f;
-  --deep: #f3dce4;
-  --paper: #fff4f6;
-  --paper2: #f9e5eb;
+  --maroon: #70243d;
+  --wine: #913c59;
+
+  /* Pink backgrounds */
+  --deep: #f8dce6;
+  --paper: #fff1f5;
+  --paper2: #fce5ec;
+
+  /* Text */
   --ink: #39232c;
   --muted: #80616d;
-  --line: #e9cbd5;
+
+  /* Decorative colours */
+  --line: #edcbd7;
   --rose: #d99aaa;
   --gold: #bd8492;
 }
+
+/* ==========================================
+   GENERAL STYLING
+   ========================================== */
 
 * {
   box-sizing: border-box;
@@ -45,23 +59,26 @@ a {
   color: inherit;
 }
 
-/* Navigation */
+/* ==========================================
+   NAVIGATION
+   ========================================== */
+
 nav {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--maroon);
+  background: #f3cbd9;
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 6vw;
-  border-bottom: 3px double var(--rose);
+  border-bottom: 3px double var(--maroon);
 }
 
 nav .logo {
   font-family: 'Cormorant Garamond', serif;
   font-size: 1.6rem;
-  color: var(--paper);
+  color: var(--maroon);
   text-decoration: none;
   font-style: italic;
 }
@@ -73,7 +90,7 @@ nav ul {
 }
 
 nav ul a {
-  color: #fceaf0;
+  color: var(--maroon);
   text-decoration: none;
   font-size: .85rem;
   letter-spacing: .14em;
@@ -85,17 +102,20 @@ nav ul a {
 
 nav ul a:hover,
 nav ul a.active {
-  color: #fff;
-  border-color: var(--rose);
+  color: var(--wine);
+  border-color: var(--maroon);
 }
 
-/* Hero section */
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
 .hero {
-  background: radial-gradient(
-    circle at 20% 10%,
-    #f8dce5 0,
-    #f1cbd7 50%,
-    #e9bdcc 100%
+  background: linear-gradient(
+    135deg,
+    #fbeaf0,
+    #f4cfdd,
+    #efc0d1
   );
   color: var(--ink);
   padding: 6rem 6vw 7rem;
@@ -135,7 +155,10 @@ nav ul a.active {
   display: block;
 }
 
-/* Profile photo */
+/* ==========================================
+   PROFILE PHOTO
+   ========================================== */
+
 .photo {
   position: relative;
   justify-self: center;
@@ -148,7 +171,7 @@ nav ul a.active {
   overflow: hidden;
   border: 6px solid var(--paper);
   box-shadow: 0 20px 50px rgba(100, 27, 53, .2);
-  background: var(--wine);
+  background: var(--rose);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -178,7 +201,10 @@ nav ul a.active {
   transform: translateX(-50%) rotate(-4deg);
 }
 
-/* Notebook-style page */
+/* ==========================================
+   NOTEBOOK PAGE
+   ========================================== */
+
 .page {
   max-width: 1080px;
   margin: -3rem auto 4rem;
@@ -190,8 +216,8 @@ nav ul a.active {
     linear-gradient(
       90deg,
       transparent 54px,
-      rgba(217, 154, 170, .45) 54px,
-      rgba(217, 154, 170, .45) 56px,
+      rgba(217, 154, 170, .35) 54px,
+      rgba(217, 154, 170, .35) 56px,
       transparent 56px
     ),
     repeating-linear-gradient(
@@ -213,6 +239,10 @@ nav ul a.active {
     transparent 7px
   ) 0 0/16px 60px repeat-y;
 }
+
+/* ==========================================
+   SECTIONS AND HEADINGS
+   ========================================== */
 
 section {
   margin-bottom: 4.5rem;
@@ -245,7 +275,10 @@ p {
   max-width: 44rem;
 }
 
-/* Cards */
+/* ==========================================
+   CARDS
+   ========================================== */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -254,7 +287,7 @@ p {
 }
 
 .note {
-  background: #fffafd;
+  background: #fff5f8;
   padding: 1.6rem;
   position: relative;
   box-shadow: 0 6px 16px rgba(100, 27, 53, .1);
@@ -302,7 +335,10 @@ p {
   color: var(--wine);
 }
 
-/* Highlights */
+/* ==========================================
+   HIGHLIGHTS
+   ========================================== */
+
 .highlights {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -313,7 +349,7 @@ p {
 .hl {
   border-left: 4px solid var(--maroon);
   padding: 1rem 1.2rem;
-  background: rgba(255, 250, 253, .85);
+  background: #fce5ec;
   transition: .3s;
 }
 
@@ -333,7 +369,10 @@ p {
   color: var(--rose);
 }
 
-/* Experience */
+/* ==========================================
+   EXPERIENCE
+   ========================================== */
+
 .jobs {
   display: grid;
   gap: 1rem;
@@ -354,17 +393,20 @@ p {
   color: var(--maroon);
 }
 
-/* Contact */
+/* ==========================================
+   CONTACT
+   ========================================== */
+
 .contact {
-  background: var(--maroon);
-  color: var(--paper);
+  background: #f3cbd9;
+  color: var(--ink);
   padding: 3rem;
   text-align: center;
   margin: 0 -2vw;
 }
 
 .contact h2 {
-  color: var(--paper);
+  color: var(--maroon);
 }
 
 .contact p {
@@ -375,8 +417,9 @@ p {
   display: inline-block;
   margin: .4rem;
   padding: .8rem 1.8rem;
-  border: 1px solid var(--rose);
-  color: var(--paper);
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
+  background: #fbeaf0;
   text-decoration: none;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -385,11 +428,14 @@ p {
 }
 
 .btn:hover {
-  background: var(--rose);
-  color: var(--maroon);
+  background: var(--maroon);
+  color: white;
 }
 
-/* Project layouts */
+/* ==========================================
+   PROJECT LAYOUTS
+   ========================================== */
+
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -402,7 +448,7 @@ p {
 }
 
 figure {
-  background: #fffafd;
+  background: #fff5f8;
   padding: 1rem 1rem .6rem;
   box-shadow: 0 8px 20px rgba(100, 27, 53, .12);
   transform: rotate(-1.2deg);
@@ -428,7 +474,10 @@ figcaption {
   line-height: 1.3;
 }
 
-/* Problem statement */
+/* ==========================================
+   PROBLEM STATEMENT
+   ========================================== */
+
 .statement {
   border: 2px solid var(--maroon);
   padding: 1.4rem 1.6rem;
@@ -436,7 +485,7 @@ figcaption {
   font-size: 1.45rem;
   font-style: italic;
   color: var(--maroon);
-  background: #fffafd;
+  background: #fff5f8;
   position: relative;
 }
 
@@ -453,7 +502,10 @@ figcaption {
   color: var(--wine);
 }
 
-/* Timeline */
+/* ==========================================
+   TIMELINE
+   ========================================== */
+
 .timeline {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -501,7 +553,10 @@ figcaption {
   margin: 0 auto;
 }
 
-/* Project stages */
+/* ==========================================
+   PROJECT STAGES
+   ========================================== */
+
 .stage {
   margin: 1.6rem 0;
   padding-left: 1.2rem;
@@ -517,7 +572,7 @@ figcaption {
 
 .road div {
   padding: 1.2rem;
-  background: #fffafd;
+  background: #fce5ec;
   border-top: 4px solid var(--line);
   font-size: .95rem;
 }
@@ -539,7 +594,10 @@ figcaption {
   color: var(--wine);
 }
 
-/* Reflection */
+/* ==========================================
+   REFLECTION
+   ========================================== */
+
 .reflect {
   max-width: 760px;
 }
@@ -567,16 +625,22 @@ figcaption {
   text-align: right;
 }
 
-/* Footer */
+/* ==========================================
+   FOOTER
+   ========================================== */
+
 footer {
   text-align: center;
-  color: var(--wine);
+  color: var(--maroon);
   padding: 2rem;
   font-size: .85rem;
   letter-spacing: .1em;
 }
 
-/* Scroll animations */
+/* ==========================================
+   SCROLL ANIMATIONS
+   ========================================== */
+
 .fade {
   opacity: 0;
   transform: translateY(24px);
@@ -588,8 +652,12 @@ footer {
   transform: none;
 }
 
-/* Responsive layout */
+/* ==========================================
+   RESPONSIVE LAYOUT
+   ========================================== */
+
 @media(max-width:820px) {
+
   .hero, .split {
     grid-template-columns: 1fr;
   }
@@ -626,6 +694,7 @@ footer {
 }
 
 @media(max-width:500px) {
+
   .timeline, .road {
     grid-template-columns: 1fr;
   }
@@ -634,184 +703,4 @@ footer {
     width: 240px;
     height: 300px;
   }
-}
-
-:root {
-  --maroon: #70243d;
-  --wine: #913c59;
-  --deep: #f8e6ec;
-  --paper: #fff8fa;
-  --paper2: #fcebf0;
-  --ink: #39232c;
-  --muted: #80616d;
-  --line: #edcfda;
-  --rose: #d99aaa;
-  --gold: #bd8492;
-}
-
-/* Navigation */
-nav {
-  background: #f5dce5;
-  border-bottom: 3px double var(--maroon);
-}
-
-nav .logo {
-  color: var(--maroon);
-}
-
-nav ul a {
-  color: var(--maroon);
-}
-
-nav ul a:hover,
-nav ul a.active {
-  color: var(--wine);
-  border-color: var(--maroon);
-}
-
-/* Hero */
-.hero {
-  background: linear-gradient(135deg, #fbeaf0, #f1cedb);
-  color: var(--ink);
-}
-
-.hero h1 {
-  color: var(--maroon);
-}
-
-.hero h1 em {
-  color: var(--wine);
-}
-
-.hero .eyebrow,
-.hero .hand {
-  color: var(--maroon);
-}
-
-.hero p {
-  color: #583b47;
-}
-
-/* Contact */
-.contact {
-  background: #f5dce5;
-  color: var(--ink);
-}
-
-.contact h2 {
-  color: var(--maroon);
-}
-
-.btn {
-  color: var(--maroon);
-  border-color: var(--maroon);
-}
-
-.btn:hover {
-  background: var(--maroon);
-  color: white;
-}
-
-/* Footer */
-footer {
-  color: var(--maroon);
-}
-
-/* FULL PINK THEME OVERRIDE */
-
-body {
-  background: #f8e2e9 !important;
-  color: #39232c;
-}
-
-nav {
-  background: #f4d3df !important;
-  border-bottom: 3px double #70243d;
-}
-
-nav .logo,
-nav ul a {
-  color: #70243d !important;
-}
-
-.hero {
-  background: #f4d3df !important;
-  color: #39232c !important;
-}
-
-.hero h1,
-.hero .hand,
-.hero .eyebrow {
-  color: #70243d !important;
-}
-
-.hero h1 em {
-  color: #a34e6b !important;
-}
-
-.hero p {
-  color: #583b47 !important;
-}
-
-.page {
-  background-color: #fff4f7 !important;
-  background-image:
-    linear-gradient(
-      90deg,
-      transparent 54px,
-      rgba(217,154,170,.3) 54px,
-      rgba(217,154,170,.3) 56px,
-      transparent 56px
-    ),
-    repeating-linear-gradient(
-      #fff4f7 0 39px,
-      #edcfda 39px 40px
-    ) !important;
-}
-
-.page::before {
-  background: radial-gradient(
-    circle,
-    #a34e6b 6px,
-    transparent 7px
-  ) 0 0/16px 60px repeat-y !important;
-}
-
-h1, h2, h3,
-.label,
-.job strong,
-.road b,
-.sign {
-  color: #70243d !important;
-}
-
-.note,
-figure,
-.statement,
-.hl,
-.road div {
-  background-color: #fff0f4 !important;
-}
-
-.contact {
-  background: #f4d3df !important;
-  color: #39232c !important;
-}
-
-.contact h2 {
-  color: #70243d !important;
-}
-
-.btn {
-  color: #70243d !important;
-  border-color: #70243d !important;
-}
-
-.btn:hover {
-  background: #70243d !important;
-  color: white !important;
-}
-
-footer {
-  color: #70243d !important;
 }
