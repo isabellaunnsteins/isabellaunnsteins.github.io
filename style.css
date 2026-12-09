@@ -716,3 +716,102 @@ nav ul a.active {
 footer {
   color: var(--maroon);
 }
+
+/* FULL PINK THEME OVERRIDE */
+
+body {
+  background: #f8e2e9 !important;
+  color: #39232c;
+}
+
+nav {
+  background: #f4d3df !important;
+  border-bottom: 3px double #70243d;
+}
+
+nav .logo,
+nav ul a {
+  color: #70243d !important;
+}
+
+.hero {
+  background: #f4d3df !important;
+  color: #39232c !important;
+}
+
+.hero h1,
+.hero .hand,
+.hero .eyebrow {
+  color: #70243d !important;
+}
+
+.hero h1 em {
+  color: #a34e6b !important;
+}
+
+.hero p {
+  color: #583b47 !important;
+}
+
+.page {
+  background-color: #fff4f7 !important;
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent 54px,
+      rgba(217,154,170,.3) 54px,
+      rgba(217,154,170,.3) 56px,
+      transparent 56px
+    ),
+    repeating-linear-gradient(
+      #fff4f7 0 39px,
+      #edcfda 39px 40px
+    ) !important;
+}
+
+.page::before {
+  background: radial-gradient(
+    circle,
+    #a34e6b 6px,
+    transparent 7px
+  ) 0 0/16px 60px repeat-y !important;
+}
+
+h1, h2, h3,
+.label,
+.job strong,
+.road b,
+.sign {
+  color: #70243d !important;
+}
+
+.note,
+figure,
+.statement,
+.hl,
+.road div {
+  background-color: #fff0f4 !important;
+}
+
+.contact {
+  background: #f4d3df !important;
+  color: #39232c !important;
+}
+
+.contact h2 {
+  color: #70243d !important;
+}
+
+.btn {
+  color: #70243d !important;
+  border-color: #70243d !important;
+}
+
+.btn:hover {
+  background: #70243d !important;
+  color: white !important;
+}
+
+footer {
+  color: #70243d !important;
+}
