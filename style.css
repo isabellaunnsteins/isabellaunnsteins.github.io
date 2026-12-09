@@ -635,3 +635,84 @@ footer {
     height: 300px;
   }
 }
+
+:root {
+  --maroon: #70243d;
+  --wine: #913c59;
+  --deep: #f8e6ec;
+  --paper: #fff8fa;
+  --paper2: #fcebf0;
+  --ink: #39232c;
+  --muted: #80616d;
+  --line: #edcfda;
+  --rose: #d99aaa;
+  --gold: #bd8492;
+}
+
+/* Navigation */
+nav {
+  background: #f5dce5;
+  border-bottom: 3px double var(--maroon);
+}
+
+nav .logo {
+  color: var(--maroon);
+}
+
+nav ul a {
+  color: var(--maroon);
+}
+
+nav ul a:hover,
+nav ul a.active {
+  color: var(--wine);
+  border-color: var(--maroon);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #fbeaf0, #f1cedb);
+  color: var(--ink);
+}
+
+.hero h1 {
+  color: var(--maroon);
+}
+
+.hero h1 em {
+  color: var(--wine);
+}
+
+.hero .eyebrow,
+.hero .hand {
+  color: var(--maroon);
+}
+
+.hero p {
+  color: #583b47;
+}
+
+/* Contact */
+.contact {
+  background: #f5dce5;
+  color: var(--ink);
+}
+
+.contact h2 {
+  color: var(--maroon);
+}
+
+.btn {
+  color: var(--maroon);
+  border-color: var(--maroon);
+}
+
+.btn:hover {
+  background: var(--maroon);
+  color: white;
+}
+
+/* Footer */
+footer {
+  color: var(--maroon);
+}
